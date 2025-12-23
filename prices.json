@@ -1,6 +1,11 @@
 {
   "updatedUtc": "2025-12-23T00:00:00Z",
   "items": [
-    { "key": "DestinyLegendaryCardPack", "price": 125.0, "imageUrl": "" }
+    {
+      "key": "BasicCardPack",
+      "displayName": "ME02 - Phantasmal Flames",
+      "price": 125.0,
+      "imageUrl": "https://..."
+    }
   ]
 }
